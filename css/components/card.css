@@ -1,0 +1,45 @@
+.cards {
+    display: flex;
+    justify-content: center;
+    padding: 60px 0px;
+}
+
+.card {
+    background: white;
+    width: 360px; 
+    margin: 20px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(140, 115, 115, 0.05);
+}
+
+
+.card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 15px 30px rgba(140, 115, 115, 0.1);
+    border-color: #d9c8c8;
+}
+
+.card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.card-details {
+    padding: 30px;
+}
+
+.card h3 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 24px;
+    margin-bottom: 12px;
+    color: #735d5d;
+}
+
+.card p {
+    color: #a69494;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}

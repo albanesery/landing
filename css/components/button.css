@@ -1,0 +1,19 @@
+.btn-flore {
+    background-color: #d9c8c8; /* Vieux rose très clair */
+    padding: 16px 36px;
+    color: #5d4e4e;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 30px; /* Bords très arrondis pour la douceur */
+    transition: all 0.3s ease;
+    display: inline-block;
+    box-shadow: 0 4px 10px rgba(140, 115, 115, 0.15);
+}
+
+.btn-flore:hover {
+    background-color: #8c7373; /* Vieux rose foncé */
+    color: white;
+    box-shadow: 0 6px 15px rgba(140, 115, 115, 0.3);
+}

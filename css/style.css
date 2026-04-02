@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito:wght@300;600&display=swap');
+
+@import url("components/container.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background-color: #fffafb; /* Crème rosé très pâle */
+    color: #5d4e4e; /* Marron doux */
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 32px;
+    font-weight: 400;
+    color: #8c7373; /* Vieux rose foncé */
+    margin-top: 80px;
+    text-align: center;
+    letter-spacing: 1px;
+}
